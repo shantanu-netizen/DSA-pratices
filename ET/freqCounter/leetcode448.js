@@ -8,7 +8,6 @@ function disappear(arr) {
     for (let i = 1; i <= arr.length; i++){
         if (!freq[i]) {
             res.push(i)
-            freq[i]--
         }
     }
     return res
