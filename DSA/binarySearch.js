@@ -19,6 +19,7 @@ function binary(arr, target) {
 let arr = [-1, 0, 3, 4, 9, 12]
 let target = 0
 console.log(binary(arr, target))
+
 // TC: O(log(n)) because my opertions is half after calculated my mid
 function recursive(arr, tar, start, end) {
   if (start <= end) {
